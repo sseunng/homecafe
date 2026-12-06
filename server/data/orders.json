@@ -541,5 +541,21 @@
     ],
     "status": "completed",
     "createdAt": "2026-11-08T05:01:37.135Z"
+  },
+  {
+    "id": "order_1796473003578_ngxywfjre",
+    "orderNumber": 1,
+    "guestId": "guest_lz1x6fi5m5gmukgsvyw5b",
+    "nickname": "더지",
+    "items": [
+      {
+        "menuId": "menu_1782820286621",
+        "name": "핑크 레몬에이드",
+        "quantity": 1,
+        "options": "얼음 양: 적게"
+      }
+    ],
+    "status": "completed",
+    "createdAt": "2026-12-05T12:16:43.577Z"
   }
 ]
