@@ -588,7 +588,7 @@
         "default": "기본"
       }
     ],
-    "available": false
+    "available": true
   },
   {
     "id": "menu_1782819542774",
@@ -619,7 +619,7 @@
         "default": "기본"
       }
     ],
-    "available": false
+    "available": true
   },
   {
     "id": "menu_1782819618573",
@@ -854,37 +854,6 @@
     "available": true
   },
   {
-    "id": "menu_1782820644550",
-    "name": "흑임자 라떼",
-    "description": "고소한 흑임자와 우유의 부드러움이 특징인 라떼",
-    "category": "기타",
-    "image": "/uploads/menu-1782820644538-976912975.jpeg",
-    "options": [
-      {
-        "id": "opt_temp_1782820607565_uq6ul",
-        "name": "온도",
-        "type": "select",
-        "choices": [
-          "핫",
-          "아이스"
-        ],
-        "default": "핫"
-      },
-      {
-        "id": "opt_1782820631854_b8aw0",
-        "name": "얼음 양",
-        "type": "select",
-        "choices": [
-          "보통",
-          "적게",
-          "많이"
-        ],
-        "default": "보통"
-      }
-    ],
-    "available": true
-  },
-  {
     "id": "menu_1782820197954",
     "name": "체리 에이드",
     "description": "달콤하고 상큼한 맛의 체리 에이드",
@@ -953,7 +922,7 @@
         "default": "기본"
       }
     ],
-    "available": false
+    "available": true
   },
   {
     "id": "menu_1784287078644",
@@ -985,7 +954,7 @@
         "default": "기본"
       }
     ],
-    "available": false
+    "available": true
   },
   {
     "id": "menu_1784287117025",
@@ -1006,7 +975,7 @@
         "default": "보통"
       }
     ],
-    "available": false
+    "available": true
   },
   {
     "id": "menu_1793962623338",
@@ -1035,6 +1004,6 @@
         "default": 1
       }
     ],
-    "available": false
+    "available": true
   }
 ]
