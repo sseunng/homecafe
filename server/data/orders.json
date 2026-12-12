@@ -539,7 +539,7 @@
         "options": "온도: 아이스, 샷 (+1), 얼음 양: 보통, 당도 선택: 기본"
       }
     ],
-    "status": "completed",
+    "status": "picked_up",
     "createdAt": "2026-11-08T05:01:37.135Z"
   },
   {
@@ -555,7 +555,103 @@
         "options": "얼음 양: 적게"
       }
     ],
-    "status": "completed",
+    "status": "picked_up",
     "createdAt": "2026-12-05T12:16:43.577Z"
+  },
+  {
+    "id": "order_1796980309988_i16v0wapk",
+    "orderNumber": 1,
+    "guestId": "guest_nsqf0p1xamcqtm63cecx8",
+    "nickname": "환민",
+    "items": [
+      {
+        "menuId": "menu_1782817763259",
+        "name": "자바 칩 프라푸치노",
+        "quantity": 1,
+        "options": "샷 (+1), 당도 선택: 기본, 휘핑 크림: 보통"
+      }
+    ],
+    "status": "completed",
+    "createdAt": "2026-12-11T09:11:49.988Z"
+  },
+  {
+    "id": "order_1796980312681_xkyxbl6e5",
+    "orderNumber": 2,
+    "guestId": "guest_6fhxm2x7yrncb5umd7m9sq",
+    "nickname": "재연",
+    "items": [
+      {
+        "menuId": "menu_1784287078644",
+        "name": "토마토 바질 스파클링",
+        "quantity": 1,
+        "options": "얼음 양: 보통, 당도 선택: 덜 달게"
+      }
+    ],
+    "status": "completed",
+    "createdAt": "2026-12-11T09:11:52.681Z"
+  },
+  {
+    "id": "order_1796980315778_dgnsap4o7",
+    "orderNumber": 3,
+    "guestId": "guest_mr23fz6wh1bispr02lgjua",
+    "nickname": "제환민바보",
+    "items": [
+      {
+        "menuId": "menu_1782820719832",
+        "name": "말차 프라푸치노",
+        "quantity": 1,
+        "options": "당도 선택: 덜 달게"
+      }
+    ],
+    "status": "completed",
+    "createdAt": "2026-12-11T09:11:55.778Z"
+  },
+  {
+    "id": "order_1796980699340_xd65fn0xc",
+    "orderNumber": 4,
+    "guestId": "guest_i3s167ied9yu7swqavw9t",
+    "nickname": "준석",
+    "items": [
+      {
+        "menuId": "menu_1784286909414",
+        "name": "엑설런트 라떼",
+        "quantity": 1,
+        "options": "샷 (+1), 당도 선택: 기본"
+      }
+    ],
+    "status": "completed",
+    "createdAt": "2026-12-11T09:18:19.340Z"
+  },
+  {
+    "id": "order_1796980842833_y52a8fhvg",
+    "orderNumber": 5,
+    "guestId": "guest_f1mim3767n6qymg4vrz3y",
+    "nickname": "수민",
+    "items": [
+      {
+        "menuId": "menu_1793962623338",
+        "name": "보늬밤 바닐라 아이스크림",
+        "quantity": 1,
+        "options": "시럽: 보통, 샷 (+1)"
+      }
+    ],
+    "status": "completed",
+    "createdAt": "2026-12-11T09:20:42.832Z"
+  },
+  {
+    "id": "order_1796980967479_j8o53kbet",
+    "orderNumber": 6,
+    "guestId": "guest_sth7pas1dkye92k0kx1o",
+    "nickname": "구미똥",
+    "items": [
+      {
+        "menuId": "menu_1784286909414",
+        "name": "엑설런트 라떼",
+        "quantity": 1,
+        "options": "샷 (+1), 당도 선택: 기본"
+      }
+    ],
+    "status": "completed",
+    "createdAt": "2026-12-11T09:22:47.479Z"
   }
 ]
