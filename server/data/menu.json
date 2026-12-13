@@ -653,6 +653,46 @@
     "available": true
   },
   {
+    "id": "menu_1797047506526",
+    "name": "TWG 1837 블랙 티",
+    "description": "홍차에 버뮤다 삼각지대의 과일과 꽃 향기를 더한 특별한 블렌딩으로 잘 익은 베리와 아니스, 캐러멜의 향기가 긴 여운을 남겨줍니다.",
+    "category": "티 음료",
+    "image": "/uploads/menu-1797047506465-747834722.jpeg",
+    "options": [
+      {
+        "id": "opt_temp_1797047420987_2eeht",
+        "name": "온도",
+        "type": "select",
+        "choices": [
+          "핫",
+          "아이스"
+        ],
+        "default": "핫"
+      }
+    ],
+    "available": true
+  },
+  {
+    "id": "menu_1797047612381",
+    "name": "TWG 크림 카라멜 티",
+    "description": "남아프리카 공화국의 루이보스 차에 달콤한 프랑스의 향신료를 블렌딩하여 섬세하고 매력적인 차입니다. 카페인이 없어 하루 중 어느 때나 마시기 좋으며, 차 한 잔으로도 훌륭한 디저트가 완성됩니다.",
+    "category": "티 음료",
+    "image": "/uploads/menu-1797047612364-672341300.jpeg",
+    "options": [
+      {
+        "id": "opt_temp_1797047506540_7xnu2",
+        "name": "온도",
+        "type": "select",
+        "choices": [
+          "핫",
+          "아이스"
+        ],
+        "default": "핫"
+      }
+    ],
+    "available": true
+  },
+  {
     "id": "menu_1782819722062",
     "name": "잉글리쉬 브렉퍼스트 티",
     "description": "진한 벌꿀향과 그윽한 몰트향이 특징인 블랙 티",
@@ -975,7 +1015,7 @@
         "default": "보통"
       }
     ],
-    "available": true
+    "available": false
   },
   {
     "id": "menu_1793962623338",

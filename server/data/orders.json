@@ -571,7 +571,7 @@
         "options": "샷 (+1), 당도 선택: 기본, 휘핑 크림: 보통"
       }
     ],
-    "status": "completed",
+    "status": "picked_up",
     "createdAt": "2026-12-11T09:11:49.988Z"
   },
   {
@@ -587,7 +587,7 @@
         "options": "얼음 양: 보통, 당도 선택: 덜 달게"
       }
     ],
-    "status": "completed",
+    "status": "picked_up",
     "createdAt": "2026-12-11T09:11:52.681Z"
   },
   {
@@ -603,7 +603,7 @@
         "options": "당도 선택: 덜 달게"
       }
     ],
-    "status": "completed",
+    "status": "picked_up",
     "createdAt": "2026-12-11T09:11:55.778Z"
   },
   {
@@ -619,7 +619,7 @@
         "options": "샷 (+1), 당도 선택: 기본"
       }
     ],
-    "status": "completed",
+    "status": "picked_up",
     "createdAt": "2026-12-11T09:18:19.340Z"
   },
   {
@@ -635,7 +635,7 @@
         "options": "시럽: 보통, 샷 (+1)"
       }
     ],
-    "status": "completed",
+    "status": "picked_up",
     "createdAt": "2026-12-11T09:20:42.832Z"
   },
   {
@@ -651,7 +651,119 @@
         "options": "샷 (+1), 당도 선택: 기본"
       }
     ],
-    "status": "completed",
+    "status": "picked_up",
     "createdAt": "2026-12-11T09:22:47.479Z"
+  },
+  {
+    "id": "order_1797048359782_wgir8v2n5",
+    "orderNumber": 1,
+    "guestId": "guest_hheo2ayhpycd7x12enfes7",
+    "nickname": "pala",
+    "items": [
+      {
+        "menuId": "menu_1784287078644",
+        "name": "토마토 바질 스파클링",
+        "quantity": 1,
+        "options": "얼음 양: 보통, 당도 선택: 덜 달게"
+      }
+    ],
+    "status": "picked_up",
+    "createdAt": "2026-12-12T04:05:59.782Z"
+  },
+  {
+    "id": "order_1797049331215_epx5z7l37",
+    "orderNumber": 2,
+    "guestId": "guest_hheo2ayhpycd7x12enfes7",
+    "nickname": "pala",
+    "items": [
+      {
+        "menuId": "menu_1784287117025",
+        "name": "화이트 발사믹 소다",
+        "quantity": 1,
+        "options": "얼음 양: 보통"
+      }
+    ],
+    "status": "picked_up",
+    "createdAt": "2026-12-12T04:22:11.215Z"
+  },
+  {
+    "id": "order_1797049788771_z6fuhg4o4",
+    "orderNumber": 3,
+    "guestId": "guest_hheo2ayhpycd7x12enfes7",
+    "nickname": "pala",
+    "items": [
+      {
+        "menuId": "menu_1784287078644",
+        "name": "토마토 바질 스파클링",
+        "quantity": 1,
+        "options": "얼음 양: 보통, 당도 선택: 덜 달게"
+      }
+    ],
+    "status": "picked_up",
+    "createdAt": "2026-12-12T04:29:48.771Z"
+  },
+  {
+    "id": "order_1797049837140_yfbf6gq88",
+    "orderNumber": 4,
+    "guestId": "guest_hheo2ayhpycd7x12enfes7",
+    "nickname": "pala",
+    "items": [
+      {
+        "menuId": "menu_1782820197954",
+        "name": "체리 에이드",
+        "quantity": 1,
+        "options": "얼음 양: 보통"
+      }
+    ],
+    "status": "picked_up",
+    "createdAt": "2026-12-12T04:30:37.140Z"
+  },
+  {
+    "id": "order_1797050480496_1p5ynau27",
+    "orderNumber": 5,
+    "guestId": "guest_hheo2ayhpycd7x12enfes7",
+    "nickname": "pala",
+    "items": [
+      {
+        "menuId": "menu_1784286909414",
+        "name": "엑설런트 라떼",
+        "quantity": 1,
+        "options": "샷 (+1), 당도 선택: 기본"
+      }
+    ],
+    "status": "picked_up",
+    "createdAt": "2026-12-12T04:41:20.496Z"
+  },
+  {
+    "id": "order_1797051541902_zkaq9x4vg",
+    "orderNumber": 6,
+    "guestId": "guest_62w77d8wi5qfbryw2y89vq",
+    "nickname": "하주",
+    "items": [
+      {
+        "menuId": "menu_1784286909414",
+        "name": "엑설런트 라떼",
+        "quantity": 2,
+        "options": "샷 (+1), 당도 선택: 기본"
+      }
+    ],
+    "status": "picked_up",
+    "createdAt": "2026-12-12T04:59:01.902Z"
+  },
+  {
+    "id": "order_1797051671818_3akc7cpr4",
+    "orderNumber": 7,
+    "guestId": "guest_hheo2ayhpycd7x12enfes7",
+    "nickname": "pala",
+    "items": [
+      {
+        "menuId": "menu_1782820286621",
+        "name": "핑크 레몬에이드",
+        "quantity": 1,
+        "options": "얼음 양: 보통"
+      }
+    ],
+    "status": "picked_up",
+    "createdAt": "2026-12-12T05:01:11.818Z"
   }
 ]
